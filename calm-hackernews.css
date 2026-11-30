@@ -162,10 +162,18 @@
 
   tr.spacer { height: 0.9rem !important; }
 
+  /* "More": drawn like the header nav, serif and dim, so it reads as the list's last line, not a control */
   .morelink:link, .morelink:visited {
     display: inline-block !important;
     margin-top: 0.75rem !important;
+    font-family: var(--calm-font-serif) !important;
+    font-size: 1.15rem !important;
     color: var(--calm-dim) !important;
+    text-decoration: none !important;
+  }
+
+  .morelink:hover {
+    color: var(--calm-fg) !important;
     text-decoration: underline !important;
     text-underline-offset: 0.25em !important;
   }
