@@ -124,6 +124,10 @@
 
   /* the list */
   #bigbox > td { padding-top: 1.25rem !important; }
+  /* the bar is 48rem so it fits on one line; the page beneath it keeps to 46rem */
+  @media (min-width: 50rem) {
+    #bigbox > td { padding-left: 1rem !important; padding-right: 1rem !important; }
+  }
 
   .title {
     font-size: 1.25rem !important;
